@@ -1,0 +1,20 @@
+{
+  "nom": "ihm-swing-09-fenetre-secondaire-2026",
+  "titre": "IHM & Ergonomie",
+  "description": "Codes sources utilisés dans le cours 9 d'IHM SWING : Fenêtres secondaires et boîtes de dialogue.",
+  "matiere": "ihm-swing",
+  "numero": "09",
+  "theme": "fenetre-secondaire",
+  "matiereLibelle": "ihm-swing",
+  "themeLibelle": "fenêtre secondaire",
+  "sources": "sources",
+  "annee": "2026",
+  "anneeUniversitaire": "2026-2027",
+  "topics": ["ihm", "java", "swing"],
+  "licence": "apache-2.0",
+  "visibilite": "public",
+  "organisation": "killian-reine-cours",
+  "url": "https://github.com/killian-reine-cours/ihm-swing-09-fenetre-secondaire-2026",
+  "auteur": "Killian Reine",
+  "cree": "2026-11-29T21:34:00+01:00"
+}
